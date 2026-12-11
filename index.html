@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Broki's Jingleboard – Privacy Policy &amp; Support / Datenschutz &amp; Support</title>
+  <style>
+    :root {
+      --bg: #07090d;
+      --surface: #121720;
+      --surface-2: #1c2330;
+      --border: rgba(148, 163, 184, 0.2);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-2: #0ea5e9;
+      --green: #10b981;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+      background:
+        radial-gradient(ellipse 900px 520px at 12% -8%, rgba(59, 130, 246, 0.16), transparent 60%),
+        radial-gradient(ellipse 760px 480px at 88% -6%, rgba(14, 165, 233, 0.13), transparent 58%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 24px;
+      border-radius: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand svg {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #ffffff 15%, #93c5fd 70%, #38bdf8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+    }
+
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--accent), #2563eb);
+      border-color: transparent;
+      color: #fff;
+    }
+
+    nav.quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    nav.quick-nav a {
+      color: #93c5fd;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 9px;
+      background: rgba(59, 130, 246, 0.12);
+      border: 1px solid rgba(59, 130, 246, 0.25);
+    }
+
+    nav.quick-nav a:hover {
+      background: rgba(59, 130, 246, 0.22);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 19px;
+      font-weight: 800;
+      color: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+    }
+
+    h3 {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #e2e8f0;
+      margin: 20px 0 8px;
+    }
+
+    p, li {
+      font-size: 14.5px;
+      color: #cbd5e1;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .highlight-box {
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 14px;
+      color: #d1fae5;
+    }
+
+    .contact-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-top: 12px;
+    }
+
+    .contact-box code {
+      color: #38bdf8;
+      font-size: 14px;
+    }
+
+    .faq-item {
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      margin-top: 14px;
+    }
+
+    .faq-item:first-of-type {
+      border-top: none;
+      padding-top: 0;
+      margin-top: 0;
+    }
+
+    .faq-q {
+      font-weight: 700;
+      color: #f8fafc;
+      margin-bottom: 4px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 32px;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="jbGrad" x1="2" y1="2" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#3b82f6"/>
+              <stop offset="55%" stop-color="#0ea5e9"/>
+              <stop offset="100%" stop-color="#10b981"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#jbGrad)"/>
+          <rect x="8" y="8" width="10" height="10" rx="3" fill="#ffffff" fill-opacity="0.95"/>
+          <rect x="22" y="8" width="10" height="10" rx="3" fill="#ffffff" fill-opacity="0.35"/>
+          <rect x="8" y="22" width="10" height="10" rx="3" fill="#ffffff" fill-opacity="0.35"/>
+          <rect x="22.5" y="25" width="2.4" height="7" rx="1.2" fill="#ffffff"/>
+          <rect x="26.2" y="22" width="2.4" height="10" rx="1.2" fill="#ffffff"/>
+          <rect x="29.9" y="24" width="2.4" height="8" rx="1.2" fill="#ffffff"/>
+          <path d="M11.6 10.6L15.4 13L11.6 15.4V10.6Z" fill="#1d4ed8"/>
+        </svg>
+        <div>
+          <h1>Broki's Jingleboard</h1>
+          <p id="headerSubtitle">Privacy Policy &amp; App Support</p>
+        </div>
+      </div>
+
+      <div class="lang-switch">
+        <button type="button" class="lang-btn active" id="btnEn" onclick="setLang('en')">🇬🇧 English</button>
+        <button type="button" class="lang-btn" id="btnDe" onclick="setLang('de')">🇩🇪 Deutsch</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH CONTENT -->
+    <main id="contentEn">
+      <nav class="quick-nav">
+        <a href="#privacy-en">Privacy Policy</a>
+        <a href="#support-en">Support &amp; FAQ</a>
+        <a href="#contact-en">Contact</a>
+      </nav>
+
+      <section class="card" id="privacy-en">
+        <h2>Privacy Policy</h2>
+        <p><strong>Last updated:</strong> December 2026</p>
+
+        <div class="highlight-box">
+          <strong>Privacy First (Offline-First Architecture):</strong> Broki's Jingleboard does not collect, track, transmit, or sell any personal data. All your audio files, boards, profiles, and settings remain strictly local on your device.
+        </div>
+
+        <h3>1. Data Controller</h3>
+        <p>
+          Responsible for data processing in connection with the iOS/iPadOS app <strong>Broki's Jingleboard</strong>:<br />
+          Thomas Brokelmann<br />
+          Mönchengladbach, Germany<br />
+          Email: <code>[tbrokelmann@gmail.com]</code>
+        </p>
+
+        <h3>2. Data Stored Locally on Your Device</h3>
+        <p>
+          Broki's Jingleboard operates offline without user accounts or cloud servers. The following data is stored exclusively in your device's local app storage (IndexedDB / LocalStorage):
+        </p>
+        <ul>
+          <li>Audio files (e.g., MP3, WAV, M4A) imported by you for jingle playback.</li>
+          <li>Board layouts, jingle titles, icons, colors, volume/gain settings, cue points, and fade durations.</li>
+          <li>Optional JSON backup files exported manually by you via the iOS Share Sheet.</li>
+        </ul>
+
+        <h3>3. Device Permissions</h3>
+        <ul>
+          <li><strong>Microphone Access (Optional):</strong> Only used if you actively enable the <em>Auto-Ducking</em> feature to detect ambient speech volume and automatically lower music playback. Audio from the microphone is processed in real time in memory and is never recorded, saved, or transmitted.</li>
+          <li><strong>File &amp; Media Access:</strong> Used solely when you select audio files or JSON backups to import into the app.</li>
+          <li><strong>Bluetooth / MIDI (Optional):</strong> Used locally to connect external MIDI pads or Bluetooth presenters for triggering jingles.</li>
+        </ul>
+
+        <h3>4. In-App Purchases (Apple StoreKit)</h3>
+        <p>
+          Broki's Jingleboard offers a single non-consumable In-App Purchase (<em>Pro Version</em>) processed entirely through Apple's App Store (StoreKit). We do not receive or store your payment details, credit card information, or Apple ID. Apple only provides an anonymous cryptographic transaction receipt to verify your unlock status on your device.
+        </p>
+
+        <h3>5. Analytics, Tracking &amp; Third-Party SDKs</h3>
+        <p>
+          This app contains <strong>no</strong> third-party advertising SDKs, no analytics trackers, and no crash-reporting services that transmit data to external servers.
+        </p>
+
+        <h3>6. Your Rights &amp; Data Deletion</h3>
+        <p>
+          Since all app data is stored locally on your iPad/iPhone, you have full control at all times. You can delete individual jingles, boards, or profiles inside the app, or remove all data completely by uninstalling the app from your device. Under the GDPR, you have the right to information, rectification, and deletion regarding any personal communication you send us via email.
+        </p>
+      </section>
+
+      <section class="card" id="support-en">
+        <h2>Support &amp; Frequently Asked Questions (FAQ)</h2>
+
+        <div class="faq-item">
+          <div class="faq-q">How do I restore my Pro purchase on a new iPad or after reinstalling?</div>
+          <p>Tap <strong>⭐ Upgrade</strong> in the top bar and select <strong>↺ Restore Purchases</strong>. Make sure you are signed in with the same Apple ID used for the original purchase.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">How do I create a new board or import MP3 files?</div>
+          <p>Double-tap any empty area on the canvas (or open <strong>⚙️ ▾ → + Board</strong>) to add a board. Tap <strong>⚙️ Menu</strong> in the board header and select <strong>+ MP3s</strong>, or drag and drop audio files directly from the iPad Files app onto a board.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">How do I set Start/End cue points and Fade-In / Fade-Out?</div>
+          <p>Tap the gear icon (<strong>⚙︎</strong>) on any jingle pad to open the Jingle Editor. You can tap directly on the waveform or use the sliders to set Start/End cues and individual Fade-In / Fade-Out durations.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">How do I back up my boards and audio files?</div>
+          <p>Open <strong>⚙️ ▾ → 💾 Backup &amp; Storage</strong>. You can export either a lightweight layout JSON or a complete Full Backup including all audio files.</p>
+        </div>
+
+        <div class="contact-box" id="contact-en">
+          <strong>Need personal assistance or want to report a bug?</strong><br />
+          Send an email to: <code>[tbrokelmann@gmail.com]</code><br />
+          Please include your iPadOS version and a brief description of your question. We usually reply within 1–2 business days.
+        </div>
+      </section>
+    </main>
+
+    <!-- GERMAN CONTENT -->
+    <main id="contentDe" class="hidden">
+      <nav class="quick-nav">
+        <a href="#privacy-de">Datenschutzerklärung</a>
+        <a href="#support-de">Support &amp; FAQ</a>
+        <a href="#contact-de">Kontakt</a>
+      </nav>
+
+      <section class="card" id="privacy-de">
+        <h2>Datenschutzerklärung</h2>
+        <p><strong>Stand:</strong> Dezember 2026</p>
+
+        <div class="highlight-box">
+          <strong>Datenschutz zuerst (Offline-First):</strong> Broki's Jingleboard erhebt, trackt, überträgt oder verkauft keinerlei personenbezogene Daten. Alle Audiodateien, Boards, Profile und Einstellungen bleiben ausschließlich lokal auf deinem Gerät gespeichert.
+        </div>
+
+        <h3>1. Verantwortlicher</h3>
+        <p>
+          Verantwortlich für die Datenverarbeitung im Zusammenhang mit der iOS-/iPadOS-App <strong>Broki's Jingleboard</strong>:<br />
+          Thomas Brokelmann<br />
+          Mönchengladbach, Deutschland<br />
+          E-Mail: <code>[DEINE SUPPORT-E-MAIL EINTRAGEN]</code>
+        </p>
+
+        <h3>2. Lokale Datenspeicherung auf deinem Gerät</h3>
+        <p>
+          Broki's Jingleboard arbeitet vollständig offline ohne Benutzerkonto und ohne Cloud-Server. Folgende Daten werden ausschließlich im lokalen App-Speicher (IndexedDB / LocalStorage) deines Geräts abgelegt:
+        </p>
+        <ul>
+          <li>Von dir importierte Audiodateien (z. B. MP3, WAV, M4A) zur Wiedergabe deiner Jingles.</li>
+          <li>Board-Layouts, Kacheltitel, Icons, Farben, Lautstärke-/Gain-Werte, Start-/End-Cue-Points sowie Fade-Zeiten.</li>
+          <li>Optional von dir selbst exportierte JSON-Sicherungsdateien über das iOS-Teilen-Menü.</li>
+        </ul>
+
+        <h3>3. Geräteberechtigungen</h3>
+        <ul>
+          <li><strong>Mikrofonzugriff (Optional):</strong> Wird nur verwendet, wenn du die Funktion <em>Auto-Ducking</em> aktiv einschaltest, um Sprachpegel zu erkennen und laufende Musik automatisch abzusenken. Das Mikrofonsignal wird ausschließlich in Echtzeit im Arbeitsspeicher ausgewertet und weder aufgezeichnet noch gespeichert oder übertragen.</li>
+          <li><strong>Datei- &amp; Medienzugriff:</strong> Dient ausschließlich dem Import eigener Audiodateien oder JSON-Backups auf deinen Wunsch hin.</li>
+          <li><strong>Bluetooth / MIDI (Optional):</strong> Dient der lokalen Verbindung externer MIDI-Pads oder Bluetooth-Taster zur Steuerung der Jingles.</li>
+        </ul>
+
+        <h3>4. In-App-Käufe (Apple StoreKit)</h3>
+        <p>
+          Broki's Jingleboard bietet eine einmalige Freischaltung der Vollversion (<em>Pro-Version</em>, Non-Consumable) über den Apple App Store (StoreKit). Die Zahlungsabwicklung erfolgt ausschließlich über Apple. Wir erhalten keinen Zugriff auf deine Zahlungsdaten, Kreditkarteninformationen oder Apple-ID, sondern lediglich eine anonyme kryptografische Transaktionsbestätigung zur Freischaltung auf deinem Gerät.
+        </p>
+
+        <h3>5. Analyse-Tools, Tracking &amp; Drittanbieter</h3>
+        <p>
+          Die App verwendet <strong>keine</strong> Werbenetzwerke, keine Analyse- oder Tracking-SDKs und übermittelt keine Nutzungsdaten an externe Server.
+        </p>
+
+        <h3>6. Deine Rechte &amp; Löschung von Daten</h3>
+        <p>
+          Da sämtliche App-Daten lokal auf deinem iPad/iPhone gespeichert sind, hast du jederzeit die volle Kontrolle: Du kannst einzelne Jingles, Boards oder Profile direkt in der App löschen oder durch Deinstallation der App sämtliche Daten restlos entfernen. Sofern du uns per E-Mail kontaktierst, stehen dir nach der DSGVO die Rechte auf Auskunft, Berichtigung und Löschung deiner Korrespondenz zu.
+        </p>
+      </section>
+
+      <section class="card" id="support-de">
+        <h2>Support &amp; Häufige Fragen (FAQ)</h2>
+
+        <div class="faq-item">
+          <div class="faq-q">Wie stelle ich meine Pro-Version auf einem neuen iPad oder nach Neuinstallation wieder her?</div>
+          <p>Tippe oben in der Leiste auf <strong>⭐ Upgrade</strong> und wähle <strong>↺ Einkäufe wiederherstellen</strong>. Achte darauf, mit derselben Apple-ID angemeldet zu sein, mit der der Kauf getätigt wurde.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Wie lege ich ein neues Board an oder lade MP3-Dateien?</div>
+          <p>Tippe doppelt auf eine freie Fläche der Arbeitsfläche (oder öffne <strong>⚙️ ▾ → + Board</strong>), um ein neues Board zu erstellen. Über <strong>⚙️ Menü</strong> im Board-Header kannst du mit <strong>+ MP3s</strong> Audiodateien laden oder Dateien direkt per Drag &amp; Drop aus der Dateien-App auf ein Board ziehen.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Wie stelle ich Start-/Endpunkte sowie Fade-In und Fade-Out ein?</div>
+          <p>Tippe auf das Zahnrad-Symbol (<strong>⚙︎</strong>) einer Kachel. Im Jingle-Editor kannst du Start- und Endpunkt direkt in der Wellenform antippen oder über die Regler anpassen sowie individuelle Ein- und Ausblendzeiten festlegen.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Wie sichere ich meine Boards und Jingles?</div>
+          <p>Öffne <strong>⚙️ ▾ → 💾 Backup &amp; Speicher</strong>. Dort kannst du entweder nur das Layout oder ein Voll-Backup inklusive aller Audiodateien als JSON-Datei sichern.</p>
+        </div>
+
+        <div class="contact-box" id="contact-de">
+          <strong>Persönlicher Support &amp; Rückfragen:</strong><br />
+          Schreibe uns eine E-Mail an: <code>[DEINE SUPPORT-E-MAIL EINTRAGEN]</code><br />
+          Bitte gib bei technischen Fragen kurz deine iPadOS-Version an. Wir antworten in der Regel innerhalb von 1–2 Werktagen.
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Thomas Brokelmann · Broki's Jingleboard
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isDe = lang === 'de';
+      document.getElementById('contentEn').classList.toggle('hidden', isDe);
+      document.getElementById('contentDe').classList.toggle('hidden', !isDe);
+      document.getElementById('btnEn').classList.toggle('active', !isDe);
+      document.getElementById('btnDe').classList.toggle('active', isDe);
+      document.getElementById('headerSubtitle').textContent = isDe
+        ? 'Datenschutzerklärung & App-Support'
+        : 'Privacy Policy & App Support';
+      document.documentElement.lang = isDe ? 'de' : 'en';
+    }
+  </script>
+</body>
+</html>
