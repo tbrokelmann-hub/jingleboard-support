@@ -469,4 +469,8 @@
       document.getElementById('headerSubtitle').textContent = isDe
         ? 'Datenschutzerklärung & App-Support'
         : 'Privacy Policy & App Support';
-      document
+      document.documentElement.lang = isDe ? 'de' : 'en';
+    }
+  </script>
+</body>
+</html>
