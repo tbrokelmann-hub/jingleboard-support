@@ -133,6 +133,15 @@
       margin-bottom: 22px;
     }
 
+    .card a, footer a {
+      color: #38bdf8;
+      text-decoration: underline;
+    }
+
+    .card a:hover, footer a:hover {
+      color: #93c5fd;
+    }
+
     h2 {
       margin-top: 0;
       font-size: 19px;
@@ -247,12 +256,12 @@
         <p><strong>Last updated:</strong> December 2026</p>
 
         <div class="highlight-box">
-          <strong>Privacy First (Offline-First Architecture):</strong> Broki's Jingleboard does not collect, track, transmit, or sell any personal data. All your audio files, boards, profiles, and settings remain strictly local on your device.
+          <strong>Privacy First (Offline-First Architecture):</strong> Broki's Jingleboard does not collect, track, transmit, or sell any personal data. All your audio files, voice announcements, boards, profiles, and settings remain strictly local on your device.
         </div>
 
         <h3>1. Data Controller</h3>
         <p>
-          Responsible for data processing in connection with the iOS/iPadOS app <strong>Broki's Jingleboard</strong> (home screen name: <em>Broki's JB</em>):<br />
+          Responsible for data processing in connection with the mobile app <strong>Broki's Jingleboard</strong> (home screen name: <em>Broki's JB</em>) for iOS, iPadOS, and Android:<br />
           Thomas Brokelmann<br />
           Mönchengladbach, Germany<br />
           Email: <code>tbrokelmann@gmail.com</code>
@@ -260,25 +269,31 @@
 
         <h3>2. Data Stored Locally on Your Device</h3>
         <p>
-          Broki's Jingleboard operates offline without user accounts or cloud servers. The following data is stored exclusively in your device's local app storage (IndexedDB / LocalStorage):
+          Broki's Jingleboard operates offline without user accounts or cloud servers. The following data is stored exclusively in your device's local app storage (IndexedDB / LocalStorage / local app cache):
         </p>
         <ul>
           <li>Audio files (e.g., MP3, WAV, M4A) imported by you for jingle playback.</li>
           <li>Board layouts, jingle titles, icons, colors, volume/gain settings, cue points, and fade durations.</li>
-          <li>Optional JSON backup files exported manually by you via the iOS Share Sheet.</li>
+          <li>Stadium Announcer (TTS) pad texts, selected system voice, and local audio effect settings (pre-chime, reverb, echo).</li>
+          <li>Optional JSON backup files exported manually by you via your device's Share Sheet.</li>
         </ul>
 
-        <h3>3. Device Permissions</h3>
+        <h3>3. Device Permissions &amp; On-Device Processing</h3>
         <ul>
+          <li><strong>Speech Synthesis / TTS (Local):</strong> Voice announcements use the operating system's built-in offline speech synthesis engine directly on your device. No entered text or generated speech is sent to external servers.</li>
           <li><strong>Microphone Access (Optional):</strong> Only used if you actively enable the <em>Auto-Ducking</em> feature to detect ambient speech volume and automatically lower music playback. Audio from the microphone is processed in real time in memory and is never recorded, saved, or transmitted.</li>
           <li><strong>Local Network / Wi-Fi (Optional):</strong> Used solely for the optional <em>Wi-Fi Remote Control</em> feature to connect your own devices (e.g., iPhone and iPad/Mac) within the same local Wi-Fi network. No data leaves your local network.</li>
           <li><strong>File &amp; Media Access:</strong> Used solely when you select audio files or JSON backups to import into the app.</li>
           <li><strong>Bluetooth / MIDI (Optional):</strong> Used locally to connect external MIDI pads or Bluetooth presenters for triggering jingles.</li>
         </ul>
 
-        <h3>4. In-App Purchases (Apple StoreKit)</h3>
+        <h3>4. In-App Purchases, Subscriptions &amp; Terms of Use</h3>
         <p>
-          Broki's Jingleboard offers a single non-consumable In-App Purchase (<em>Pro Version</em>) processed entirely through Apple's App Store (StoreKit). We do not receive or store your payment details, credit card information, or Apple ID. Apple only provides an anonymous cryptographic transaction receipt to verify your unlock status on your device.
+          Broki's Jingleboard offers optional <em>Pro</em> upgrades available as auto-renewable subscriptions (<strong>Monthly</strong> or <strong>Yearly</strong>, which may include an introductory free trial period) as well as a one-time non-consumable <strong>Lifetime</strong> purchase. All transactions are processed entirely through Apple's App Store (StoreKit) or Google Play Billing. We do not receive or store your payment details, credit card information, or store account credentials; the platform provider only supplies a cryptographic transaction entitlement on your device to verify your unlock status.
+        </p>
+        <p>
+          Auto-renewable subscriptions renew automatically unless canceled at least 24 hours before the end of the current billing period (or free trial period) in your Apple ID or Google Play account settings. Lifetime is a one-time purchase without automatic renewal. For iOS/iPadOS purchases and subscriptions, Apple's Standard End User License Agreement (EULA) applies:
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple Standard Terms of Use (EULA)</a>.
         </p>
 
         <h3>5. Analytics, Tracking &amp; Third-Party SDKs</h3>
@@ -288,7 +303,7 @@
 
         <h3>6. Your Rights &amp; Data Deletion</h3>
         <p>
-          Since all app data is stored locally on your iPad/iPhone, you have full control at all times. You can delete individual jingles, boards, or profiles inside the app, or remove all data completely by uninstalling the app from your device. Under the GDPR, you have the right to information, rectification, and deletion regarding any personal communication you send us via email.
+          Since all app data is stored locally on your device, you have full control at all times. You can delete individual jingles, boards, or profiles inside the app, or remove all data completely by uninstalling the app from your device. Under the GDPR, you have the right to information, rectification, and deletion regarding any personal communication you send us via email.
         </p>
       </section>
 
@@ -296,13 +311,18 @@
         <h2>Support &amp; Frequently Asked Questions (FAQ)</h2>
 
         <div class="faq-item">
-          <div class="faq-q">How do I restore my Pro purchase on a new iPad or after reinstalling?</div>
-          <p>Open <strong>☰ Menu → ⭐ Upgrade</strong> and select <strong>↺ Restore Purchases</strong>. Make sure you are signed in with the same Apple ID used for the original purchase.</p>
+          <div class="faq-q">How do I restore my Pro subscription or Lifetime purchase on a new device?</div>
+          <p>Open <strong>☰ Menu → ⭐ Upgrade</strong> and select <strong>↺ Restore Purchases</strong>. Make sure you are signed in with the same Apple ID (or Google Play account) used for the original purchase.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">How do I manage or cancel my Pro subscription?</div>
+          <p>Inside the app, open <strong>☰ Menu → ⭐ Pro</strong> and tap <strong>⚙️ Manage Subscription</strong>, or open your device's system settings → Apple ID → <strong>Subscriptions</strong> (or Google Play → Payments &amp; subscriptions). Cancel at least 24 hours before the end of your current period or free trial to avoid renewal.</p>
         </div>
 
         <div class="faq-item">
           <div class="faq-q">How do I create a new board or import MP3 files?</div>
-          <p>Double-tap any empty area on the canvas (or open <strong>☰ Menu → ⚙️ Settings → + Board</strong>) to add a board. Tap <strong>⚙️ Menu</strong> in the board header and select <strong>+ MP3s</strong>, or drag and drop audio files directly from the iPad Files app onto a board.</p>
+          <p>Double-tap any empty area on the canvas (or open <strong>☰ Menu → ⚙️ Settings → + Board</strong>) to add a board. Tap <strong>⚙️ Menu</strong> in the board header and select <strong>+ MP3s</strong>, or drag and drop audio files directly from the Files app onto a board.</p>
         </div>
 
         <div class="faq-item">
@@ -323,7 +343,7 @@
         <div class="contact-box" id="contact-en">
           <strong>Need personal assistance or want to report a bug?</strong><br />
           Send an email to: <code>tbrokelmann@gmail.com</code><br />
-          Please include your iOS/iPadOS version and a brief description of your question. We usually reply within 1–2 business days.
+          Please include your device model, OS version, and a brief description of your question. We usually reply within 1–2 business days.
         </div>
       </section>
     </main>
@@ -341,12 +361,12 @@
         <p><strong>Stand:</strong> Dezember 2026</p>
 
         <div class="highlight-box">
-          <strong>Datenschutz zuerst (Offline-First):</strong> Broki's Jingleboard erhebt, trackt, überträgt oder verkauft keinerlei personenbezogene Daten. Alle Audiodateien, Boards, Profile und Einstellungen bleiben ausschließlich lokal auf deinem Gerät gespeichert.
+          <strong>Datenschutz zuerst (Offline-First):</strong> Broki's Jingleboard erhebt, trackt, überträgt oder verkauft keinerlei personenbezogene Daten. Alle Audiodateien, Sprachdurchsagen, Boards, Profile und Einstellungen bleiben ausschließlich lokal auf deinem Gerät gespeichert.
         </div>
 
         <h3>1. Verantwortlicher</h3>
         <p>
-          Verantwortlich für die Datenverarbeitung im Zusammenhang mit der iOS-/iPadOS-App <strong>Broki's Jingleboard</strong> (Homescreen-Name: <em>Broki's JB</em>):<br />
+          Verantwortlich für die Datenverarbeitung im Zusammenhang mit der App <strong>Broki's Jingleboard</strong> (Homescreen-Name: <em>Broki's JB</em>) für iOS, iPadOS und Android:<br />
           Thomas Brokelmann<br />
           Mönchengladbach, Deutschland<br />
           E-Mail: <code>tbrokelmann@gmail.com</code>
@@ -354,25 +374,31 @@
 
         <h3>2. Lokale Datenspeicherung auf deinem Gerät</h3>
         <p>
-          Broki's Jingleboard arbeitet vollständig offline ohne Benutzerkonto und ohne Cloud-Server. Folgende Daten werden ausschließlich im lokalen App-Speicher (IndexedDB / LocalStorage) deines Geräts abgelegt:
+          Broki's Jingleboard arbeitet vollständig offline ohne Benutzerkonto und ohne Cloud-Server. Folgende Daten werden ausschließlich im lokalen App-Speicher (IndexedDB / LocalStorage / lokaler App-Cache) deines Geräts abgelegt:
         </p>
         <ul>
           <li>Von dir importierte Audiodateien (z. B. MP3, WAV, M4A) zur Wiedergabe deiner Jingles.</li>
           <li>Board-Layouts, Kacheltitel, Icons, Farben, Lautstärke-/Gain-Werte, Start-/End-Cue-Points sowie Fade-Zeiten.</li>
-          <li>Optional von dir selbst exportierte JSON-Sicherungsdateien über das iOS-Teilen-Menü.</li>
+          <li>Stadionsprecher-Texte (TTS), gewählte Systemstimme sowie lokale Klangeinstellungen (Vorab-Gong, Hall, Echo).</li>
+          <li>Optional von dir selbst exportierte JSON-Sicherungsdateien über das Teilen-Menü deines Geräts.</li>
         </ul>
 
-        <h3>3. Geräteberechtigungen</h3>
+        <h3>3. Geräteberechtigungen &amp; lokale Verarbeitung</h3>
         <ul>
+          <li><strong>Sprachausgabe / TTS (Lokal):</strong> Stadionsprecher-Durchsagen werden lokal über die integrierte Offline-Sprachsynthese deines Betriebssystems erzeugt. Weder eingegebene Texte noch erzeugte Sprachsignale werden an externe Server übertragen.</li>
           <li><strong>Mikrofonzugriff (Optional):</strong> Wird nur verwendet, wenn du die Funktion <em>Auto-Ducking</em> aktiv einschaltest, um Sprachpegel zu erkennen und laufende Musik automatisch abzusenken. Das Mikrofonsignal wird ausschließlich in Echtzeit im Arbeitsspeicher ausgewertet und weder aufgezeichnet noch gespeichert oder übertragen.</li>
           <li><strong>Lokales Netzwerk / WLAN (Optional):</strong> Dient ausschließlich der optionalen <em>WLAN-Fernsteuerung</em>, um deine eigenen Geräte (z. B. iPhone und iPad/Mac) innerhalb desselben lokalen WLAN-Netzes zu verbinden. Es verlassen keinerlei Daten dein lokales Netzwerk.</li>
           <li><strong>Datei- &amp; Medienzugriff:</strong> Dient ausschließlich dem Import eigener Audiodateien oder JSON-Backups auf deinen Wunsch hin.</li>
           <li><strong>Bluetooth / MIDI (Optional):</strong> Dient der lokalen Verbindung externer MIDI-Pads oder Bluetooth-Taster zur Steuerung der Jingles.</li>
         </ul>
 
-        <h3>4. In-App-Käufe (Apple StoreKit)</h3>
+        <h3>4. In-App-Käufe, Abonnements &amp; Nutzungsbedingungen</h3>
         <p>
-          Broki's Jingleboard bietet eine einmalige Freischaltung der Vollversion (<em>Pro-Version</em>, Non-Consumable) über den Apple App Store (StoreKit). Die Zahlungsabwicklung erfolgt ausschließlich über Apple. Wir erhalten keinen Zugriff auf deine Zahlungsdaten, Kreditkarteninformationen oder Apple-ID, sondern lediglich eine anonyme kryptografische Transaktionsbestätigung zur Freischaltung auf deinem Gerät.
+          Broki's Jingleboard bietet optionale Freischaltungen für <em>Broki's Jingleboard Pro</em> als automatisch verlängerbare Abonnements (<strong>Monatlich</strong> oder <strong>Jährlich</strong>, ggf. inklusive eines kostenlosen Einführungs-Testzeitraums) sowie als einmaligen <strong>Lifetime</strong>-Kauf (Non-Consumable) an. Die Zahlungsabwicklung erfolgt ausschließlich über den Apple App Store (StoreKit) bzw. Google Play Billing. Wir erhalten keinen Zugriff auf deine Zahlungsdaten, Kreditkarteninformationen oder Store-Zugangsdaten, sondern lediglich eine kryptografische Transaktionsbestätigung auf deinem Gerät zur Prüfung des Freischaltstatus.
+        </p>
+        <p>
+          Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ablauf des aktuellen Abrechnungszeitraums (bzw. Testzeitraums) in den Apple-ID- oder Google-Play-Kontoeinstellungen gekündigt werden. Der Lifetime-Tarif ist ein Einmalkauf ohne automatische Verlängerung. Ergänzend gelten für iOS/iPadOS die Standard-Nutzungsbedingungen (EULA) von Apple:
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple Standard-Nutzungsbedingungen (EULA)</a>.
         </p>
 
         <h3>5. Analyse-Tools, Tracking &amp; Drittanbieter</h3>
@@ -382,7 +408,7 @@
 
         <h3>6. Deine Rechte &amp; Löschung von Daten</h3>
         <p>
-          Da sämtliche App-Daten lokal auf deinem iPad/iPhone gespeichert sind, hast du jederzeit die volle Kontrolle: Du kannst einzelne Jingles, Boards oder Profile direkt in der App löschen oder durch Deinstallation der App sämtliche Daten restlos entfernen. Sofern du uns per E-Mail kontaktierst, stehen dir nach der DSGVO die Rechte auf Auskunft, Berichtigung und Löschung deiner Korrespondenz zu.
+          Da sämtliche App-Daten lokal auf deinem Gerät gespeichert sind, hast du jederzeit die volle Kontrolle: Du kannst einzelne Jingles, Boards oder Profile direkt in der App löschen oder durch Deinstallation der App sämtliche Daten restlos entfernen. Sofern du uns per E-Mail kontaktierst, stehen dir nach der DSGVO die Rechte auf Auskunft, Berichtigung und Löschung deiner Korrespondenz zu.
         </p>
       </section>
 
@@ -390,8 +416,13 @@
         <h2>Support &amp; Häufige Fragen (FAQ)</h2>
 
         <div class="faq-item">
-          <div class="faq-q">Wie stelle ich meine Pro-Version auf einem neuen iPad oder nach Neuinstallation wieder her?</div>
-          <p>Öffne <strong>☰ Menü → ⭐ Upgrade</strong> und wähle <strong>↺ Einkäufe wiederherstellen</strong>. Achte darauf, mit derselben Apple-ID angemeldet zu sein, mit der der Kauf getätigt wurde.</p>
+          <div class="faq-q">Wie stelle ich mein Pro-Abo oder meinen Lifetime-Kauf auf einem neuen Gerät wieder her?</div>
+          <p>Öffne <strong>☰ Menü → ⭐ Upgrade</strong> und wähle <strong>↺ Einkäufe wiederherstellen</strong>. Achte darauf, mit derselben Apple-ID (bzw. demselben Google-Play-Konto) angemeldet zu sein, mit der der Kauf getätigt wurde.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Wie verwalte oder kündige ich mein Pro-Abonnement?</div>
+          <p>Tippe direkt in der App unter <strong>☰ Menü → ⭐ Pro</strong> auf <strong>⚙️ Abo verwalten</strong> oder öffne die Systemeinstellungen deines Geräts → Apple-ID → <strong>Abonnements</strong> (bzw. Google Play → Zahlungen &amp; Abos). Kündige mindestens 24 Stunden vor Ablauf des aktuellen Zeitraums oder Gratis-Tests, um eine Verlängerung zu vermeiden.</p>
         </div>
 
         <div class="faq-item">
@@ -417,13 +448,14 @@
         <div class="contact-box" id="contact-de">
           <strong>Persönlicher Support &amp; Rückfragen:</strong><br />
           Schreibe uns eine E-Mail an: <code>tbrokelmann@gmail.com</code><br />
-          Bitte gib bei technischen Fragen kurz deine iOS-/iPadOS-Version an. Wir antworten in der Regel innerhalb von 1–2 Werktagen.
+          Bitte gib bei technischen Fragen kurz dein Gerätemodell und die Betriebssystem-Version an. Wir antworten in der Regel innerhalb von 1–2 Werktagen.
         </div>
       </section>
     </main>
 
     <footer>
-      &copy; 2026 Thomas Brokelmann · Broki's Jingleboard
+      &copy; 2026 Thomas Brokelmann · Broki's Jingleboard ·
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use (Apple EULA)</a>
     </footer>
   </div>
 
@@ -437,8 +469,4 @@
       document.getElementById('headerSubtitle').textContent = isDe
         ? 'Datenschutzerklärung & App-Support'
         : 'Privacy Policy & App Support';
-      document.documentElement.lang = isDe ? 'de' : 'en';
-    }
-  </script>
-</body>
-</html>
+      document
